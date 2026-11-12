@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Hotel Room Reservation</title>
+</head>
+<body>
+    <h1 style="text-align: center;" ; color = "blue">Hotel Room Reservation</h1>
+    <form>
+       <h3 style="text-align: center;"> Name:<input type="text" required></h3>
+        
+        <label for="email" style="text-align: center;">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <br><br text-align: center;>
+        <label for="checkin"; style="text-align: left ;">Check-in Date:</label>
+        <input type="date" id="checkin" name="checkin" required>
+        
+        <label for="checkout" ;style="text-align: right;">Check-out Date:</label>
+        <input type="date" id="checkout" name="checkout" required>
+        <br><br>
+        <label for="room">Room Type:</label>
+        <select id="room" name="room" required>
+            <option value="">Select a room</option>
+            <option value="single">Single Bed</option>
+            <option value="double">Double Bed</option>
+            <option value="suite">Suite</option>
+        </select>
+        <br><br>
+        <input type="submit" value="Reserve Room">
+    </form>
+</body>
+</html>
