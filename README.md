@@ -1,1 +1,3 @@
-a repository for HTML stuff
+This is my first repository for HTML stuff 
+Author- Vanshika 
+ 
