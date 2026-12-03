@@ -1,1 +1,1 @@
-a repository for collage  stuff
+a repository for HTML stuff
